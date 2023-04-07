@@ -5,7 +5,7 @@
 
 공식 위키 가이드는 표준 프레임워크 포털 내 제공되는 링크를 확인 바랍니다.
 
-* [공통컴포넌트 프로젝트 가이드](https://www.egovframe.go.kr/wiki/doku.php?id=egovframework:com:v4.1:init)
+* [공통컴포넌트 가이드](https://www.egovframe.go.kr/wiki/doku.php?id=egovframework:com:v4.1:init)
 
 오른쪽 메뉴에서 문서의 선택 및 열람이 가능합니다.
 
