@@ -1,8 +1,9 @@
 ### Home
 * [home](https://github.com/eGovFramework/egovframe-common-components/wiki)
 
-### 환경 구성
-
+### 다운로드
+* [표준프레임워크 개발환경](https://www.egovframe.go.kr/home/sub.do?menuNo=39)
+* [표준프레임워크 공통컴포넌트](https://www.egovframe.go.kr/home/sub.do?menuNo=47)
 
 ### wiki 페이지 편집 가이드
 * [wiki 페이지 관리](https://github.com/eGovFramework/egovframe-template-simple-react/wiki/wiki-%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B4%80%EB%A6%AC)
