@@ -17,6 +17,11 @@
 
 ## 환경 구성
 
+* JDK 1.8, Tomcat 9.0을 기준으로 구성
+* DB script는 (/script/) 해당 DB에 ddl, dml을 활용하셔 직접 import해야 정상적으로 작동함
+* 표준프레임워크에서 제공하는 8종(alitbase, cubrid, mysql, oracle, tibero, maria, postgres, goldilocks) 이외의 DB에 사용하기 위해서는 기존의 ddl, dml을 참조하여 커스터마이징하여 생성해야 함
+* globals.properties 파일에서 DB정보 입력해야 정상적으로 작동함
+* Code, Server, DB의 인코딩 설정을 UTF-8로 하는 것을 권장
 
 ## wiki page 편집 가이드
 * [wiki 페이지 관리](https://github.com/eGovFramework/egovframe-template-simple-react/wiki/wiki-%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B4%80%EB%A6%AC)
