@@ -5,7 +5,7 @@
 
 공식 위키 가이드는 표준 프레임워크 포털 내 제공되는 링크를 확인 바랍니다.
 
-* [템플릿 프로젝트 가이드](https://www.egovframe.go.kr/wiki/doku.php?id=egovframework:let4.0)
+* [공통컴포넌트 프로젝트 가이드](https://www.egovframe.go.kr/wiki/doku.php?id=egovframework:com:v4.1:init)
 
 오른쪽 메뉴에서 문서의 선택 및 열람이 가능합니다.
 
@@ -13,11 +13,10 @@
 
 ## 다운로드
 * [표준프레임워크 개발환경](https://www.egovframe.go.kr/home/sub.do?menuNo=39)
-* [Node.js](https://nodejs.org/ko/)
+* [표준프레임워크 공통컴포넌트](https://www.egovframe.go.kr/home/sub.do?menuNo=47)
 
 ## 환경 구성
-* [Create React App Script](https://github.com/eGovFramework/egovframe-template-simple-react/wiki/Create-React-App-Script)
-* [Developmet env Setting](https://github.com/eGovFramework/egovframe-template-simple-react/wiki/Developmet-env-Setting)
+
 
 ## wiki page 편집 가이드
 * [wiki 페이지 관리](https://github.com/eGovFramework/egovframe-template-simple-react/wiki/wiki-%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B4%80%EB%A6%AC)
@@ -25,7 +24,6 @@
 ## 참고
 * [표준 프레임워크 센터](https://www.egovframe.go.kr/home/main.do)
 * [자주 묻는 질문](https://www.egovframe.go.kr/home/sub.do?menuNo=68)
-* [리액트 공식 문서](https://ko.reactjs.org/docs/getting-started.html)
 
 ## 컨트리뷰션
 * [Git 사용 환경 설정](https://github.com/eGovFramework/egovframe-template-simple-react/wiki/Git-%EC%82%AC%EC%9A%A9-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
