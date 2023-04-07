@@ -1,5 +1,6 @@
 ### Home
-* [home](https://github.com/eGovFramework/egovframe-common-components/wiki)
+* [공통컴포넌트 가이드](https://www.egovframe.go.kr/wiki/doku.php?id=egovframework:com:v4.1:init)
+* [묻고 답하기 게시판](https://www.egovframe.go.kr/home/sub.do?menuNo=69)
 
 ### 다운로드
 * [표준프레임워크 개발환경](https://www.egovframe.go.kr/home/sub.do?menuNo=39)
