@@ -9,6 +9,9 @@
 ### wiki 페이지 편집 가이드
 * [wiki 페이지 관리](https://github.com/eGovFramework/egovframe-template-simple-react/wiki/wiki-%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B4%80%EB%A6%AC)
 
+### 기술 문서
+* [JDK 11 적용 시 트러블 슈팅 (java.xml.parsers 및 org.w3c.dom)](https://github.com/eGovFramework/egovframe-common-components/wiki/JDK-11-%EC%A0%81%EC%9A%A9-%EC%8B%9C-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-(java.xml.parsers-%EB%B0%8F-org.w3c.dom))
+
 ### Contribution
 * [Git 사용 환경 설정](https://github.com/eGovFramework/egovframe-template-simple-react/wiki/Git-%EC%82%AC%EC%9A%A9-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
 * [개인용 접근 토큰 생성](https://github.com/eGovFramework/egovframe-template-simple-react/wiki/%EA%B0%9C%EC%9D%B8%EC%9A%A9-%EC%A0%91%EA%B7%BC-%ED%86%A0%ED%81%B0-%EC%83%9D%EC%84%B1)
