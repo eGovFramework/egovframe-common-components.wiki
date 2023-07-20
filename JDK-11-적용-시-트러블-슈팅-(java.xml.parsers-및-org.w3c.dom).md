@@ -30,7 +30,7 @@
 ![doc6](https://github.com/eGovFramework/egovframe-common-components/assets/3771788/d844177b-3fb5-4880-8eae-15c5bba43ed4)
 ![doc7](https://github.com/eGovFramework/egovframe-common-components/assets/3771788/179c217c-5715-4acc-b8cb-b9730790295a)
 
-## 정상 구동 확인
+## 4. 정상 구동 확인
 
 * 정상적으로 빌드 후, 실행되는 것을 확인한다.
 ![doc7](https://github.com/eGovFramework/egovframe-common-components/assets/3771788/f78a63c7-7aa5-478d-be77-98c92385657f)
